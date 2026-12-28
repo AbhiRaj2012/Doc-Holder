@@ -1,0 +1,3 @@
+Copy the zip to your offline Ubuntu machine, unzip it, and run:
+./studio/scripts/install_offline.sh && ./studio/scripts/start_studio.sh
+Then open [http://127.0.0.1:8765](http://127.0.0.1:8765), pick your Ollama model (gpt-oss:20b, gemma4:12b, or qwen 9B coder) in Settings, and start building.
